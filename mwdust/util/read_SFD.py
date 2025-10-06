@@ -1,5 +1,5 @@
 import sys
-import distutils.sysconfig as sysconfig
+import sysconfig
 import ctypes
 import ctypes.util
 from numpy.ctypeslib import ndpointer
